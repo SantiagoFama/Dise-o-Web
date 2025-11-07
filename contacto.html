@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Contacto</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="about.html">Sobre Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="contactForm">
+      <h2>Escribinos</h2>
+      <label>Nombre:
+        <input type="text" id="nombre" required>
+      </label>
+
+      <label>Email:
+        <input type="email" id="email" required>
+      </label>
+
+      <label>Mensaje:
+        <textarea id="mensaje" required></textarea>
+      </label>
+
+      <label>Categoría:
+        <select id="categoria">
+          <option value="">Seleccionar...</option>
+          <option value="consulta">Consulta</option>
+          <option value="sugerencia">Sugerencia</option>
+          <option value="otros">Otros</option>
+        </select>
+      </label>
+
+      <fieldset>
+        <legend>¿Desea recibir novedades?</legend>
+        <label><input type="radio" name="novedades" value="si"> Sí</label>
+        <label><input type="radio" name="novedades" value="no"> No</label>
+      </fieldset>
+
+      <button type="submit">Enviar</button>
+    </form>
+    <img src="img/contacto.jpg" alt="Contacto" class="img-form">
+  </main>
+
+  <footer>
+    <p>Desarrollado por Carrizo Rodrigo - Juarez Mateo - Fama Santiago | <a href="https://github.com/SantiagoFama/Dise-o-Web.git">Repositorio GitHub</a></p>
+  </footer>
+</body>
+</html>
